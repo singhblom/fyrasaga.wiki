@@ -1,3 +1,5 @@
+De gamla magiker som har härskat den sista cykeln.
+
 # Häxan – Simon
 
 En gammal trollpacka som har magiska varelser som främsta allierade istället för människor. Tänkt inte glättiga älvor utan snarare Pans labyrint.
