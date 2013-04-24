@@ -51,6 +51,11 @@ Cathalan (av järnfolket) är egentligen känd för att hans hustru gör så utm
 ## Trälar
 Järnfolket tar gärna trälar när de plundrar. De som inte kan försvara sig är inte värda sin frihet. Järnfolket i Vesslavik har dock inte plundrat sedan de flydde och grundade Vesslavik. De behornade hade med sig trälar när de anlände, men bland de behornade anses det lämpligt att låta trälbarn genomgå mandomsprov när de är gamla nog och om de visar sig vara riktiga män så erbjuds de en plats bland de fria. Samma sak gäller kvinnor, även om de traditionellt har det svårare att visa sig de passar som fritt folk. En del bland byns invånare är ättlingar till trälar, andra är trälar. De flesta är släkt med trälar som kom med de behornade, men vissa av byns män (främst Thorvald Björnram som är rikast) har köpt nya trälar vid de sällsynta tillfällen då tillfälle givits då man har haft kontakt med utomstående.
 
+## Bran Tremawr
+Driftig. Stor och stark karl, ser väldigt dum ut, men är i själva verket ganska händig. Bra med slunga. Gillar inte närkamp. Bror till Faolan. Följde med både på Båtfärden och i Jakten på Ania.
+
+
+
 ## Ett antal unga män
 Med på båten.
 
@@ -61,8 +66,6 @@ Amhalghaidh - Fåfäng
 Beatar - Entusiastisk
 
 Bearach - Farlig
-
-Bran Tremawr - Driftig. Stor och stark karl, ser väldigt dum ut, men är i själva verket ganska händig. Bra med slunga. Gillar inte närkamp. Bror till Faolan.
 
 Agmund - Enträgen
 
