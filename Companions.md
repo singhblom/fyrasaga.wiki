@@ -4,9 +4,18 @@ De ungas kapabla vänner och allierade.
 
 Allevi föddes som son till Syllevi Kassivas, Kassi-stammens hövding. Precis innan kampanjen börjar kom några troll och slog ihjäl hela stammen, utom Allevi (och kanske några grogs) som var ute och jagade. Allevi svär därför naturligtvis på sin fars grav att ha ihjäl Häxan och ger sig ut för att söka efter nya trollprinsar som kan hjälpa honom. Allevi är en i allmänhet ganska badass outdoorsman, och som många simmersmanska ädlingar dessutom varulv eller shapeshifter.
 
+## Brister
+* Lycanthrope
+* Hatred (Häxan)
+* Outlaw leader
+
 # Orm Svarte – Robin
 
 En ganska framgångsrik men något inkompetent legoknekt/fredlös-ledare som companion. Jag väljer det som passar med vilken magiker han ska hänga med. Hans koncept är typ att han tror att han är mycket smartare än vad han är men att det alltid är hans underhuggare som missförstår hans grandiosa planer (difficult underlings).
+
+## Brister
+* Difficult underlings
+* Outlaw leader
 
 # Ania – Emil
 
