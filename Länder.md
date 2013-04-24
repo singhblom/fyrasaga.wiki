@@ -2,13 +2,13 @@
 Jag tänker mig att Skuggmantels starka fäste är en gammal stad som är lite grand en hybrid mellan Venedig och Rom, men i starkt förfall. Den är full av gamla vackra marmorpalats, med mäktiga familjer som håller hov i dem. En gammal förbannelse vilar över platsen sen ett tidigare trollkarlskrig, och kanske en tredjedel av dessa palats är förseglade, med skyddsbesvärjelser och ritualer som håller Grå Döden borta.
 
 # Häxhjärtat
-I Häxans skog finns det stammar av skogsmän, så kallade simmersmän, som lever på att jaga och fiska, och ibland försöker bedriva lite svedjebruk här och där. De har snirkliga svarta och gröna tatueringar över ansikte och kropp, och sjunger sånger om tiden för tvåhundra år sedan då Assimer Ulvakung härskade över skogen och simmermännen var hans trogna tjänare. Häxan dödade sen Assimer, så simmermännen har numera naturligtvis inte alls en bra relation till sin lokala magiker. Häxan låter troll och oknytt plåga dem bäst de vill.
+Den djupaste delen av häxans skog, där troll och andra nattälvor följer Häxans order. I mitten av Häxhjärtat, i de mörka bergen, bor Häxan själv.
 
 # Vedmarken
 Nordliga gränsen till Östveden. Kall som tusan.
 
 # Östveden
-Där de flesta kvarvarande
+I Häxans skog finns det stammar av skogsmän, så kallade simmersmän, som lever på att jaga och fiska, och ibland försöker bedriva lite svedjebruk här och där. De har snirkliga svarta och gröna tatueringar över ansikte och kropp, och sjunger sånger om tiden för tvåhundra år sedan då Assimer Ulvakung härskade över skogen och simmermännen var hans trogna tjänare. Häxan dödade sen Assimer, så simmermännen har numera naturligtvis inte alls en bra relation till sin lokala magiker. Häxan låter troll och oknytt plåga dem bäst de vill.
 
 # Ömmel
 Ett av kungarikena som utgö Mellien. Mest Arturskt. Adelsmän kallar varandra Ser Ditt och Ser Datt, och pratar om jordens bananform.
