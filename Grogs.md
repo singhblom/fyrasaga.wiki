@@ -1,0 +1,112 @@
+Grogs är mindre karaktärer som vi har i en stor pool.
+
+# Ett antal unga bybor
+
+## Ailean
+Hetsig
+
+## Amhalghaidh
+Fåfäng
+
+## Beatar
+Entusiastisk
+
+## Bearach
+Farlig
+
+## Agmund
+Enträgen
+
+## Comhan
+Dyster
+
+## Dán
+Busig
+
+## Doicail
+Energisk
+
+## Annar
+Flitig
+
+## Aric
+Eftertänksam
+
+## Dómnahlaidh
+Debattlysten
+
+## Eógan
+Drumlig
+
+## Garbhan
+Grälsjuk
+
+## Egil Njugg
+Impulsiv
+
+## Guire
+Munter
+
+## Gleb
+Ofin
+
+## Haakon
+Självsäker
+
+## Fennris
+Slö
+
+## Taog
+Uppblåst
+
+## Ruiradh
+Våldsam
+
+# Thorvaldingarna
+
+## Egil Thorvaldsson
+Eftertänksam. Son till Björnram, förälskad i Maire. En av byns bästa svärdsmän, redig karl.
+
+## Egor Thorvaldsson
+Lättlurad. Mellanbroder av Thorvaldssönerna. En god man, även om han inte är så klok.
+
+## Eskil Thorvaldsson
+Misstänksam. Yngste Thorvaldssonen.
+
+# Bröderna Tremawr
+
+## Bran Tremawr
+Stor och driven. Duktig med slunga.
+
+### Characteristics
+Int +1, Per +2, Pre +1, Com +1, Str 0, Sta +2, Dex +1, Qik -2.
+### Dygder och Brister
+Large, Puissant Thrown Weapon, Driven, Greedy.
+### Skills
+_Age_ 28. 
+## Caireal Tremawr
+Cynisk. Spelar flöjt.
+
+## Eicheard Tremawr
+Egendomlig. Drar bisarra vitsar.
+
+## Luag Tremawr
+Samvetslös. Tror sig själv vara en kvinnokarl.
+
+# Simmermännen
+Allevis fränder och män
+
+## Jokki
+Shaman. _Simon_.
+
+## Jormo
+Jägare. _Robin_.
+
+## Sinneri
+Sorgsen.
+
+## Asko
+Hatisk.
+
+## Vissi
+Pojke. Bara fjorton fyllda.
