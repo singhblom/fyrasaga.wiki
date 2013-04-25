@@ -4,11 +4,17 @@ De ungas kapabla vänner och allierade.
 
 Allevi föddes som son till Syllevi Kassivas, Kassi-stammens hövding. Precis innan kampanjen börjar kom några troll och slog ihjäl hela stammen, utom Allevi (och kanske några grogs) som var ute och jagade. Allevi svär därför naturligtvis på sin fars grav att ha ihjäl Häxan och ger sig ut för att söka efter nya trollprinsar som kan hjälpa honom. Allevi är en i allmänhet ganska badass outdoorsman, och som många simmersmanska ädlingar dessutom varulv eller shapeshifter.
 
+I hans följe finns de kvarvarande resterna av Kassi-stammen, Jokki shamanen, Jormo Jägare, Sinneri, Asko, Vissi, och några till.
+
 ## Brister
 * **Lycanthrope** Allevi kan normalt kontrollera sin förvandling, men varje fullmåne blir han en blodtörstig varg.
-* **Hatred** Häxan slog ihjäl Allevis hela familj.
-* **Outlaw leader** Allevi jagas av häxan och trollen lite då och då.
-* **Lost loved ones** Allevi tror att några av hans stam kanske överlevde -- som fångar eller lyckades fly. Han skulle gå till väldigt långt för att rädda dem om han trodde att det fanns en chans. Han är därför inte alltid rationell om folk lyckas övertyga honom om att hans stamfränder kan räddas.
+* **Hatred** _major personality_ Häxan slog ihjäl Allevis hela familj.
+* **Lost loved ones** _major story_ Allevi tror att några av hans stam kanske överlevde -- som fångar eller lyckades fly. Han skulle gå till väldigt långt för att rädda dem om han trodde att det fanns en chans. Han är därför inte alltid rationell om folk lyckas övertyga honom om att hans stamfränder kan räddas.
+* **Proud** _minor_ Allevi är son till en av simmermännens hövdingar och Assimers blod flyter i hans ådror. Hans blod är således lika fint som någon annans, och han kräver den respekt han förtjänar.
+
+## Dygder
+Shapeshifter, Ways of the Woods, Mercenary Captain, Privileged Upbringing, Animal Ken, Improved Characteristics, Simmerman.
+
 
 # Orm Svarte – Robin
 
