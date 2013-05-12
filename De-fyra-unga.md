@@ -6,6 +6,8 @@ Muireach vet inte var han kommer ifrån. Han kom till Veslavik med Emils kompanj
 
 Hans “flagga” (saker jag gärna vill göra i kampanjen) är att kalla upp spöken efter andra gamla magiker och försöka lära mig av dem. 
 
+Story/personality flaws: Plagued by supernatural being (demonen Forcas). Ambitious (bli mäktigaste nekromantikern). Second sight (iofs inte storyflaw, men ändå).
+
 # Faolan Tremawr - Martin
 
 Bard-magiker. Gör mycket av sin magi genom att spela på sin harpa. Faolan är ganska aggresiv och den som är mest drivande för att de fyra unga ska etablera sig som en större makt, samla arméer och dräpa den gamla (och alla andra eventuella konkurrenter). Bror till Callum.
