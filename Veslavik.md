@@ -97,6 +97,8 @@ Egor Thorvaldsson - Lättlurad. Mellanbroder av Thorvaldssönerna. En god man, �
 
 Eskil Thorvaldsson - Misstänksam
 
+Eidan - Thorvalds spårande träl
+
 Guire - Munter
 
 Gleb - Ofin

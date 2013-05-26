@@ -50,12 +50,10 @@ på egen hand, men kanske om han får en liten knuff...
 * Survival                1
 * Brawl                   1
 * Law                     3
-* 
 * Bows                    1
 * Thrown Weapon           2
 * Single Weapon           4
 * Great Weapon            1
-* 
 * Carouse                 1
 * Proffession Fisherman   3
 * Leadership              2
