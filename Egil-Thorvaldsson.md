@@ -37,6 +37,9 @@ på egen hand, men kanske om han får en liten knuff...
 * Thorvald  : Indifference
 * Egor      : Loyalty, Pity
 * Eskil     : Love
+* Rory      : Gratefull, is Cool
+* Mamarra   :
+* Allevi    : also Cool, Loyal
 
 ## Skills
 * Behornatspråk           5
@@ -60,3 +63,7 @@ på egen hand, men kanske om han får en liten knuff...
 * Tactics                 1
 * Ride                    2
 * Swim                    1
+
+## Combat
+weap       | ini | att | def | dmg
+axe/sheild | 2   | 12  | 10  |  7
