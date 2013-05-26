@@ -91,7 +91,7 @@ Garbhan - Grälsjuk
 
 Egil Njugg - Impulsiv
 
-Egil Thorvaldsson - Eftertänksam. Son till Björnram, förälskad i Maire. En av byns bästa svärdsmän, redig karl.
+[[Egil-Thorvaldsson]] Eftertänksam. Son till Björnram, förälskad i Maire. En av byns bästa svärdsmän, redig karl.
 
 Egor Thorvaldsson - Lättlurad. Mellanbroder av Thorvaldssönerna. En god man, även om han inte är så klok.
 
