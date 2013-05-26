@@ -64,7 +64,7 @@ Våldsam
 
 # Thorvaldingarna
 
-## Egil Thorvaldsson
+## [[Egil-Thorvaldsson]]
 Eftertänksam. Son till Björnram, förälskad i Maire. En av byns bästa svärdsmän, redig karl.
 
 ## Egor Thorvaldsson
