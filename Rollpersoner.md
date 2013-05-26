@@ -1,3 +1,3 @@
 Rollpersoner
 
-[[rps/egil]]
+[[Egil-Thorvaldsson]]
