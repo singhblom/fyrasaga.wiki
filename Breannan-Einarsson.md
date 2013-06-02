@@ -63,7 +63,7 @@ Cailean
 
 ## Forms
 * Creo 0
-* Integgego 1
+* Intellego 1
 * Muto 9
 * Perdo 1
 * Rego 0
