@@ -38,27 +38,27 @@ Cailean
 
 ## Skills
 <table>
-<th>Skill</th><th>score</th>
-<td>Orskmål</td><td>3</td>
-<td>Orsk Lore</td><td>2</td>
-<td>Athletics</td><td>2</td>
-<td>Awareness</td><td>2</td>
-<td>Brawl</td><td>1</td>
-<td>Charm</td><td>1</td>
-<td>Folk Ken</td><td>2</td>
-<td>Guile</td><td>2</td>
-<td>Stealth</td><td>1</td>
-<td>Survival</td><td>1</td>
-<td>Swim</td><td>2</td>
-<td>Behornatmal</td><td>5</td>
-<td>Hunt</td><td>2</td>
-<td>Magic Theory</td><td>1</td>
-<td>Craft tanner</td><td>3</td>
-<td>Ride</td><td>1</td>
-<td>Parma Magica</td><td>1</td>
-<td>Finesse</td><td>1</td>
-<td>Animal Handling</td><td>1</td>
-<td>Bow</td><td>2</td>
+<tr><th>Skill</th><th>score</th></tr>
+<tr><td>Orskmål</td><td>3</td></tr>
+<tr><td>Orsk Lore</td><td>2</td></tr>
+<tr><td>Athletics</td><td>2</td></tr>
+<tr><td>Awareness</td><td>2</td></tr>
+<tr><td>Brawl</td><td>1</td></tr>
+<tr><td>Charm</td><td>1</td></tr>
+<tr><td>Folk Ken</td><td>2</td></tr>
+<tr><td>Guile</td><td>2</td></tr>
+<tr><td>Stealth</td><td>1</td></tr>
+<tr><td>Survival</td><td>1</td></tr>
+<tr><td>Swim</td><td>2</td></tr>
+<tr><td>Behornatmal</td><td>5</td></tr>
+<tr><td>Hunt</td><td>2</td></tr>
+<tr><td>Magic Theory</td><td>1</td></tr>
+<tr><td>Craft tanner</td><td>3</td></tr>
+<tr><td>Ride</td><td>1</td></tr>
+<tr><td>Parma Magica</td><td>1</td></tr>
+<tr><td>Finesse</td><td>1</td></tr>
+<tr><td>Animal Handling</td><td>1</td></tr>
+<tr><td>Bow</td><td>2</td></tr>
 </table>
 
 ## Forms
