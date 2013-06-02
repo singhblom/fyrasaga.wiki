@@ -16,7 +16,7 @@ Bard-magiker. Gör mycket av sin magi genom att spela på sin harpa. Faolan är 
 
 Stor och bullrig elementalist.
 
-# Bärve Einarsson - Emil
+# [[Breannan-Einarsson]] - Emil
 
 Bärve har lyckats med bedrifted att vara det svarta fåret trots att han är Einars ende barn. Ständigt kritiserad av sin far för att vara värdelös på sitt yrke (garvare) och ogift trots att han är över 20 år.  Han har trots detta följt med flera gånger på sin fars handelsresor.  Han är allmänt ansedd som en fegis och en idiot.
 
