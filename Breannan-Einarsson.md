@@ -42,12 +42,12 @@ Cailean
 <tr><td>Orskmål</td><td>3</td></tr>
 <tr><td>Orsk Lore</td><td>2</td></tr>
 <tr><td>Athletics</td><td>2</td></tr>
-<tr><td>Awareness</td><td>2</td></tr>
+<tr><td>Awareness</td><td>3</td></tr>
 <tr><td>Brawl</td><td>1</td></tr>
 <tr><td>Charm</td><td>1</td></tr>
 <tr><td>Folk Ken</td><td>2</td></tr>
 <tr><td>Guile</td><td>2</td></tr>
-<tr><td>Stealth</td><td>1</td></tr>
+<tr><td>Stealth</td><td>2</td></tr>
 <tr><td>Survival</td><td>1</td></tr>
 <tr><td>Swim</td><td>2</td></tr>
 <tr><td>Behornatmal</td><td>5</td></tr>
@@ -57,8 +57,8 @@ Cailean
 <tr><td>Ride</td><td>1</td></tr>
 <tr><td>Parma Magica</td><td>1</td></tr>
 <tr><td>Finesse</td><td>1</td></tr>
-<tr><td>Animal Handling</td><td>1</td></tr>
-<tr><td>Bow</td><td>2</td></tr>
+<tr><td>Animal Handling</td><td>2</td></tr>
+<tr><td>Bow</td><td>3</td></tr>
 </table>
 
 ## Forms
