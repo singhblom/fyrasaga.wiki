@@ -18,10 +18,22 @@ Shapeshifter, Ways of the Woods, Mercenary Captain, Privileged Upbringing, Anima
 
 # Orm Svarte – Robin
 
-En ganska framgångsrik men något inkompetent legoknekt/fredlös-ledare som companion. Jag väljer det som passar med vilken magiker han ska hänga med. Hans koncept är typ att han tror att han är mycket smartare än vad han är men att det alltid är hans underhuggare som missförstår hans grandiosa planer (difficult underlings).
+Skarphedens fredlöse son. Tror att han är mycket smartare än vad han är men att det alltid är hans underhuggare som missförstår hans grandiosa planer (difficult underlings). Har råkat nämna för Allevi och Egil Thorvaldsson att han är Skarphedens son och hur det skedde att han blev fredlös (hans far dömde honom till det efter en inte riktigt rättvis envig), men det är inte allmän kunskap. Orm är rik, självsäker och väldigt pengagirig. Han tror otvivlande på att de behornades lag är den rätta vägen (något han lärde sig från sin far iaf) men ser inga problem med att använda list för att pervertera dess syfte. Han upplever att det hans far gjorde mot honom varken var rättvist eller befogat. Han vill hämnas både den oförrätten och bevisa sin fars arrogans.
+
+Blir ibland kallad Skvatte av sina mannar, ett smeknamn hans far myntade då han först hörde tillnamnet Svarte. Kallas för "Svarte" p g a sina fina svarta sammetskläder och hans blåoxiderade brynja.
+
+## Dygder
+* Greater Immunity, Iron
+* Entrancement
+* Wealthy
+* Luck
 
 ## Brister
 * Difficult underlings
+* Delusion (thinks he's a master mind)
+* Ability Block (academic skills)
+* Busy body
+* Avaracious, Major
 * Outlaw leader
 
 # Ania – Emil
