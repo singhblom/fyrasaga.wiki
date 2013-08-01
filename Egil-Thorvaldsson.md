@@ -65,5 +65,6 @@ på egen hand, men kanske om han får en liten knuff...
 * Swim                    1
 
 ## Combat
-| weap       | ini | att | def | dmg |
-| axe/sheild | 2   | 12  | 10  |  7  |
+weap, ini, att, def, dmg
+axe/sheild, 2, 12, 10, 7
+bows           5
