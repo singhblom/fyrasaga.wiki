@@ -73,6 +73,42 @@ Lättlurad. Mellanbroder av Thorvaldssönerna. En god man, även om han inte är
 ## Eskil Thorvaldsson
 Misstänksam. Yngste Thorvaldssonen.
 
+Int -2
+Per 0 
+Str 3
+sta 2
+pre -1
+com -1
+dex +1
+qui +1
+
+Pesonality traits: Feg +1 , självisk + 3, girig + 2 , ogin + 3, 
+
+Ålder: 25
+
+375
+
+Area lore, vessalia 
+Athletics
+Awareness
+Brawl
+Folk ken
+Guile
+Stealth
+Survival
+Carouse 
+Fishing
+Charm
+Animal Ken
+Guile Hunt
+Inrigue Leadership
+Single weapon
+Great weapon
+Bows
+PRofession: Soldier
+
+
+
 # Bröderna Tremawr
 
 ## Bran Tremawr
