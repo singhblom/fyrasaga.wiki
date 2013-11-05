@@ -84,6 +84,8 @@ qui +1
 
 Pesonality traits: Feg +1 , självisk + 3, girig + 2 , ogin + 3, 
 
+Flaws. Envious
+
 Ålder: 25
 
 375
