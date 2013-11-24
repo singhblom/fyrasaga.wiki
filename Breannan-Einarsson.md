@@ -29,7 +29,7 @@
 ## Personality
 * Försiktig
 * Feg
-* Blödig
+* Egocentrisk
 
 ## Relations
 Faolan
@@ -65,7 +65,7 @@ Cailean
 * Creo 0
 * Intellego 1
 * Muto 9
-* Perdo 1
+* Perdo 3
 * Rego 0
 
 ## Tech
@@ -75,9 +75,15 @@ Cailean
 * Corpus 4
 * Herbam 7
 * Ignem 0
-* Imaginem 3
+* Imaginem 1
 * Mentem 0
 * Terram 0
 * Vim 0
 
 
+## Combat
+<table>
+<tr><th>weap</th><th>init</th><th>att</th><th>def</th><th>dmg</th></tr>
+<tr><td>brawl</td>-2<td>3</td>0<td>6</td></tr>
+<tr><td>bow</td>0<td>10</td>2<td>7</td></tr>
+</table>
