@@ -62,6 +62,12 @@ Uppblåst
 ## Ruiradh
 Våldsam
 
+## Aske
+Bor på Thorvalds gård, redig karl. Förlåvad med Ceanag
+
+## Ceanag
+Fager, pålitlig, syster till Ruiradh
+
 # Thorvaldingarna
 
 ## [[Egil-Thorvaldsson]]
