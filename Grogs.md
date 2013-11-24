@@ -68,6 +68,9 @@ Bor på Thorvalds gård, redig karl. Förlåvad med Ceanag
 ## Ceanag
 Fager, pålitlig, syster till Ruiradh
 
+## Dolidh
+syster till Ruiradh
+
 ## [[Hilda]]
 
 # Caóhmins familj
