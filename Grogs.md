@@ -68,6 +68,21 @@ Bor på Thorvalds gård, redig karl. Förlåvad med Ceanag
 ## Ceanag
 Fager, pålitlig, syster till Ruiradh
 
+## [[Hilda]]
+
+# Caóhmins familj
+
+## Caóhmin
+
+## Aod
+Caóhmins förstfödde
+
+## Aongas
+Caóhmins andra son
+
+## Caoimhe
+Dotter, yngst. Byns fagraste kvinna.
+
 # Thorvaldingarna
 
 ## [[Egil-Thorvaldsson]]
