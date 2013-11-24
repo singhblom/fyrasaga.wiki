@@ -1,4 +1,5 @@
 # Hilda Bjornsdottir
+Bråkig men modig.
 
 ## Flaws
 
@@ -16,9 +17,9 @@
 * qui  1
 
 ## Personality
-* Cautious
+* Brave
 * Proud
-* Loyal
+* Trouble maker
 
 ## Relations
 * Ragnar Fåorda  : Very nice
