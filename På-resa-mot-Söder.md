@@ -39,3 +39,5 @@ Handlare. Klipsk. Herre till Grönö. Han plågas av pirater som Thorvald Björn
 Efter att ha fått löften från Torkel och Ösmund om hjälp återvänder Thorvald till sin gård för vintern. På tidig vår blotar han och ger sig av till [[Veinhamn]] i Silvern för att skaffa lots. Hos uterna i Veinhamn sluter de resande avtal med Tjeilvar Steirmann att vara deras styrman. Efter en del bråk efter att Eskil har vunnit för mycket i tärningspel ger sällskapet sig av.
 
 Floden Ania är den första floden på vägen mot Sömmel. De resande får hjälp av lokalbefolkningen delar av vägen.
+
+Floden Vilja är den andra floden.
