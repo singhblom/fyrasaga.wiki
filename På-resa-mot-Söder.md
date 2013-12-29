@@ -24,13 +24,13 @@ Thorvalds broder Thorfinn Höge återvänder till Thorvalds gård, stympad och f
 
 För att få hjälp med att få tillbaks skatten ger sig Thorvald av för att prata med sina gamla vapenbröder Ösmund och Torkel.
 
-## Ösmund Långyxa
+### Ösmund Långyxa
 
 Ösmund är herre till Munterhem. Glad kille, inte så smart. Har stulit Ethelric Thegns dotter Wynflaed som fru. Ethelric är herre till Bergarth och en av Feodar Sjufots thegner.
 
 Eskil föreslår under kvällens gästabud att Ethelrics son Saxulf ska försöka dräpa sin far, vilket får Saxulf att brusa upp och starta bråk.
 
-## Torkel Enöga
+### Torkel Enöga
 
 Handlare. Klipsk. Herre till Grönö. Han plågas av pirater som Thorvald Björnram och vänner krossar.
 
