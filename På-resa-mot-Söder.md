@@ -40,4 +40,4 @@ Efter att ha fått löften från Torkel och Ösmund om hjälp återvänder Thorv
 
 Floden Ania är den första floden på vägen mot Sömmel. De resande får hjälp av lokalbefolkningen delar av vägen.
 
-Floden Vilja är den andra floden.
+Floden Vilja är den andra floden. På vägen dit möter de _Branimir Casimirovitch_, kung _Casimir av Nevas_ son. Neva är en trevlig stad, och kung Casimir har ett stort runt bord med riddare kring det i mitten av sin festsal.
