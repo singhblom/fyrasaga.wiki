@@ -1,4 +1,4 @@
-Dessa följer med Thorbjörn Björnram på hans färd söderut, i hans egen båt. Först, hans söner Egil och Eskil. Sedan ett antal män från gården.
+Dessa följer med Thorvald Björnram på hans färd söderut, i hans egen båt. Först, hans söner Egil och Eskil. Sedan ett antal män från gården.
 
 ## Män från gården
 
