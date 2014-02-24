@@ -18,8 +18,12 @@ De fyra trollkarlarna upptäcker sina förmågor, och börjar lära sig magi.
 
 [[Älvor och Tjuvar]] - Orm, Allevi och Egil försöker övertyga jarl Athelstan om att svära trohet till Vessalia. Under tiden blir de indragna i en konflikt mellan Athelstan och en älvamö, och dräper trollkarlen Mord.
 
-# Är3 - Fuck it
+# År 3 - Fuck it
 
-Gog och Bearach åker och hämtar Gogs nya flickvänn och slår samtidigt ihjäl en byhövding.
+Gog och Bearach åker och hämtar Gogs nya flickvän och slår samtidigt ihjäl en byhövding.
 
+# År 4 - Spridda för vinden
 
+[[Aza-Gogs krona]] - Gog och Breannan ger sig ut för att hitta Aza-Gogs krona, tillsammans med ett stort följe av raska karlar från byn. På båtfärden dit så hittar de en gammal padda i en grotta, som ger dem ledtrådar om vad som hände med Aza-Gog. Väl i Ietnamark så möter de lokalbefolkningen så väl som utsända av både Skuggmantel och Skarpheden. I en sammandrabbning med Skuggmantels män splittras sällskapet och Breannan bestämmer sig för att följa den bergsgetternas konung för att se vad den kan lära honom. I detta följs han av en av Skarphedens labbar och en av bymännen, alla i bergsgetshamn. Gog med följe tar sig till Aza-Gogs gamla säte där han förstenas i det ögonblick som han griper efter kronan, allt medan Skuggmantels män slåss mot en ilsken drake.
+
+[[Demon i skog i grotta]] Ojoj, folk dör nästan.
