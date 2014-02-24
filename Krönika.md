@@ -28,4 +28,4 @@ Gog och Bearach åker och hämtar Gogs nya flickvän och slår samtidigt ihjäl 
 
 [[Demon i skog i grotta]] Ojoj, folk dör nästan.
 
-[[En resa till Söder]] - Thorvalds bror återvänder och Thorvald måste åka söderut för att finna sin broders skatt.
+[[På resa mot Söder]] - Thorvalds bror återvänder och Thorvald måste åka söderut för att finna sin broders skatt.
