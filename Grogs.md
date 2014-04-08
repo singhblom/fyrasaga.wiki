@@ -3,7 +3,7 @@ Grogs är mindre karaktärer som vi har i en stor pool.
 # Ett antal unga bybor
 
 ## Ailean
-Hetsig
+Hetsig, följde med till Jättia.
 
 ## Amhalghaidh
 Fåfäng
@@ -21,7 +21,7 @@ Enträgen
 Dyster
 
 ## Dán
-Busig
+Busig. Följde med till Jättia, och dog där.
 
 ## Doicail
 Energisk
@@ -30,19 +30,19 @@ Energisk
 Flitig
 
 ## Aric
-Eftertänksam
+Eftertänksam. Bra lots. Reste till Jättia.
 
 ## Dómnahlaidh
 Debattlysten
 
 ## Eógan
-Drumlig
+Drumlig. Reste till Jättia.
 
 ## Garbhan
 Grälsjuk
 
 ## Egil Njugg
-Impulsiv
+Impulsiv. Son till Erik Handelsman. Gift med Aefrid. Reste med Breannan till Jättia, där han tillbringade ett halvår som get hos den vita Äldsta Bocken. Kom tillbaks med en getfrilla, och kan nu skifta hamn till get.
 
 ## Guire
 Munter
@@ -51,7 +51,7 @@ Munter
 Ofin
 
 ## Haakon
-Självsäker
+Självsäker, son till Sigurd Handelsman. Dog i Jättia.
 
 ## Fennris
 Slö
