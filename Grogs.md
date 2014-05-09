@@ -147,7 +147,7 @@ Large, Puissant Thrown Weapon, Driven, Greedy.
 ### Skills
 _Age_ 28. 
 ## Caireal Tremawr
-Cynisk. Spelar flöjt.
+Cynisk. Spelar flöjt. Hertig under Skogen älvor.
 
 ## Eicheard Tremawr
 Egendomlig. Drar bisarra vitsar.
@@ -171,4 +171,4 @@ Sorgsen.
 Hatisk.
 
 ## Vissi
-Pojke. Bara fjorton fyllda.
+Pojke. Bara fjorton fyllda. Dog när han plundrade grav i Häxkitteln.
