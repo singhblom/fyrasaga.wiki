@@ -19,7 +19,7 @@ Rysslandsbaserat Melliskt kungadöme.
 Kung Othere var en mäktig kung och tillika trollkarl som var en av De Fyra. Dagens kungar och nobelt folk i Vassel vill spåra sin släktskap tillbaka till denne. Otheres magiska kraft satt (sägs det) i hans skägg, och därför är det populärt med riktigt långt skägg som inte ska klippas. De som verkligen tillhör Otheres ätt och där blodet flyter riktigt starkt har någon övernaturlig virtue i stil med spådom, promonitions, immunitet mot eld etc. Othere återupprättade urmoderns religion och deklararede sig själv som urmoderns son och kung av hennes nåde. De fyras religion trängdes undan och dess följare förföljs ännu i Vassel. Othere dräptes emellertid av Häxan i skogen och hennes trollarméer. När Othere styrde var Vassel ett enat konungarike. Numer finns en mängd kungar som gör anspråk på att vara den sanna arvatagaren till Othere och förutbestämd att ena landet. Othere instiftade också riddarväsedet som lever kvar trots att de materiella förutsättningarna för detta varierar mellan århundradena. Finns för nuvarande mängder av landlösa “riddare” som driver runt och hoppas hitta en herre att gå ut i strid för och vinna land och ära (annars går mat på bordet bra i avvaktan på nästa krig).
 
 # Summel
-Tidigare det största melliska riket. Numera har det dock väldigt lite kontakt med Alba och Neva.
+Tidigare det största melliska riket. Numera har det dock väldigt lite kontakt med Alba och Neva. Riket är numera täckt av en skog med silkesspindlar, som handlas främst från Sörgårda, huvudstaden längs sydkusten där den Beslöjade Kungen härskar.
 
 # Alba
 Känt för sin goda getost.
@@ -28,7 +28,7 @@ Känt för sin goda getost.
 Känt för de Nevska ekskogarna, som gör många båtar.
 
 # Vämmel
-Många fiskare bor här. De äter mycket soppa.
+Många fiskare bor här. De äter mycket soppa. De många små städerna styrs av en handelsunion.
 
 # Jättia
 En gång i tiden härskade jättarna över större delen av Mellien. Här existerade då historiens enda kända konungarike styrt av jättar. Jättarna var både större och starkare än människorna som de jämt och ständigt krävde tribut av. Kungafamiljen bestod av en ätt som vid någon tid hade beblandats med människor så att de var något mindre än de andra jättarna men samtidigt något mer förståndiga så att de med list och taktik lyckades behålla makten och organisera de våldsbenägna jättarna i ett enda rike. Skuggmantel lyckades dock för någon cykel sedan utmanövrera den härskande kungafamiljen så att ett antal jättar gjorde uppror och störtade kungafamiljen som tvingades i exil västerut. Detta innebar dock fallet för jättarnas kungarike då de snart började strida inbördes vilket ledde till att människorna (som trots allt var många fler) kunde driva bort dem (vilket också var Skuggmantels plan). På så sätt grundades de mänskliga kungarikena i Mellien. Jättarna fördrevs från alla andra platser i Mellien, inklusive sitt urhem i bergen där bergsfolket tog över.
