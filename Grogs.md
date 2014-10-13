@@ -172,3 +172,52 @@ Hatisk.
 
 ## Vissi
 Pojke. Bara fjorton fyllda. Dog när han plundrade grav i Häxkitteln.
+
+
+
+
+# Orms män
+
+## Hoskuld Sigurdsson
+
+Sycophantic and believes he's wise. Incomprehensible.
+
+## Kare Bet-i-Tumme
+
+Fear of fire, berserker.
+
+## Karl-i-Arna
+
+Brilliant and disturbing. Cursed by Venus, fears women.
+
+## Sturla Sturlasson
+
+Extreme and Organized.
+
+## Falke Tveskutta
+
+Unhurried and Tolerant.
+
+## Styrsvein Rake från Syndre
+
+Unreliable and Selfless.
+
+## Njord Fylking
+
+Self-critical and Attractive.
+
+## Gunnvald Gråarnarson
+
+Serious and intolerant.
+
+## Geirr Tersmannason
+
+Uncreative and honourable.
+
+## Lögorn Hööring
+
+Amusing and brutal.
+
+## Kormak Dollusson
+
+Short-sighted and highminded.
