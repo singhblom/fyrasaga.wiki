@@ -40,6 +40,20 @@ De vilar länge i en stad tills alla sår är läkta. Sen ger de sig ut på Sunn
 
 Slutligen når de Maskalveins skogar. I skogen hör de ljud, och ett eldhatande monster anfaller dem. De hittar ett gammalt trollkarlstorn sönderrivet av växter, i vilket de finner en magisk stav, men när de tar den anfalls de av växter. Till slut hittar de skatten i ett vattenfall (med onda rankor i vattnet). Med skatten i behåll åker de glatt tillbaks, utan att ta hämnd på enucken.
 
+# År 5 - Nya Kungar i Orsk
+
 [[Nya Kungar i Orsk]] - Trollkarlarna bestämmer sig för att slå ut de andra kungarna i Orsk. Callum och Breannan tar med sig Aelfrid Syngla för att ta ner Järningakungen i Orsk. De tar sig till en av hans storman vars far är gisslan hos Järningakungen, och tar över gården. De reser sen till Järningakungens borg, där Breannan klär Aelfrid i stormannens utseende så att hon kan ta sig in i borgen. Breannan stjäl också en arkan länk till Järningakungen. Aelfrid genomskådas av stormannens far som avslöjar henne. Hon lyckas dock lura ut Järningakungen på borgmuren precis när Callums storm kommer, just vid den tid då Callums blixtritual är klar. Blixtarna steker den stackars kungen, och det finns en mindre kung i Orsk.
 
 Efter det värvar Faolan Tusensönerna till Vessalias fana och de krossar allt annat motstånd.
+
+[[En sån son]] - Oswald av Durry, son av Adda, var inte egentligen Addas son. Han var en simpel bonde som var väldigt lik den riktige Oswald. Han följs åt av suputen Skratvald Grå, Esvold (den ganska dumme), och Fritvold Förrädaren, och skickas som gisslan till trollkarlarna i Vessalia. Fritvold försöker lura trollkarlarna att Anja förgiftade en massa i gisslan. Oswald faller till sin död under undersökningen.
+
+Orm sänds ut för att ordna upp det med de trilskande stormännen. Adda hävdar att de båda skickades av Aethelbear, och att han kan hjälpa Orm hämnas åt Vessalia. Skatten är fyrfaldig, en urgammal kodex i näver som skrevs av Höre Nordanstorms med runor ristade i barken, en är en magisk ring som låter den som bär den se om den han pratar med ljuger eller inte, en är en talisman som skyddar bäraren från trolldom, och den sista vet han inte.
+
+Orm med sällskap anländer till Aethelbears borg, Skallavad. Det finns en hemlig tunnel som går från Skallavad till en bit utanför borgen. Adda vet detta eftersom han växte upp i Skallavad, som gisslan till Aethelbears far Aethelread Rask. Aethelbear är en riktig kung och har ganska stora styrkor, kanske 80 man, stationerade i borgen.
+
+När de anländer ser de Maibh smyga ut i sällskap med Athelgrim. Hon ska till Swylla, som bor i byn nära skogen. Hon har ganska länge förhandlat med Häxans utsända om en allians för att ta över Orsk. När Orm ser henne blir han störtförälskad, vilket är ömsesidigt. Athelgrim är dock också förälskad i henne, vilket komplicerar saker.
+
+De dräper också faunen Olifastro när de slåss med Swylla. De tar sig hem, och Orm gifter sig med Maibh.
+
+[[Tusensönerna i Vassel och Rhein]]
