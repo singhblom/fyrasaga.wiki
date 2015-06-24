@@ -227,11 +227,11 @@ Short-sighted and highminded.
 
 ## Engbert
 
-Överlevare och ärlig.
+Överlevare och ärlig. Kortsvärd och sköld.
 
 ## Ulstan
 
-Fru som heter Milgid. 
+Fru som heter Milgid. Båge.
 
 ## Ailín
 
