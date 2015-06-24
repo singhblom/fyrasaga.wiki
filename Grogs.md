@@ -221,3 +221,19 @@ Amusing and brutal.
 ## Kormak Dollusson
 
 Short-sighted and highminded.
+
+
+# Tredjesöner
+
+## Engbert
+
+Överlevare och ärlig.
+
+## Ulstan
+
+Fru som heter Milgid. 
+
+## Ailín
+
+Långt spjut och vresig.
+
