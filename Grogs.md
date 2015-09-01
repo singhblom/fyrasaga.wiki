@@ -178,49 +178,21 @@ Pojke. Bara fjorton fyllda. Dog när han plundrade grav i Häxkitteln.
 
 # Orms män
 
-## Hoskuld Sigurdsson
+* Hoskuld Sigurdsson - Sycophantic and believes he's wise. Incomprehensible.
+  *Hunt +5, Awareness +3*
+* Kare Bet-i-Tumme - Fear of fire, berserker. Ate the heart of a faun.
+  *Hunt +4, Hearing -3, Athletics +4*
+* Karl-i-Arna - Brilliant and disturbing. Cursed by Venus, fears women.
+* Sturla Sturlasson - Extreme and Organized.
+* Falke Tveskutta - Unhurried and Tolerant. *Survival +6, Awareness +5,
+  Athletics +3*
+* Styrsvein Rake från Syndre - Unreliable and Selfless.
+* Njord Fylking - Self-critical and Attractive.
+* Gunnvald Gråarnarson - Serious and intolerant. Ate the heart of a faun.
+* Geirr Tersmannason - Uncreative and honourable.
+* Lögorn Hööring - Amusing and brutal. *Good eyesight, Athletics +5*
+* Kormak Dollusson - Short-sighted and highminded.
 
-Sycophantic and believes he's wise. Incomprehensible.
-
-## Kare Bet-i-Tumme
-
-Fear of fire, berserker.
-
-## Karl-i-Arna
-
-Brilliant and disturbing. Cursed by Venus, fears women.
-
-## Sturla Sturlasson
-
-Extreme and Organized.
-
-## Falke Tveskutta
-
-Unhurried and Tolerant.
-
-## Styrsvein Rake från Syndre
-
-Unreliable and Selfless.
-
-## Njord Fylking
-
-Self-critical and Attractive.
-
-## Gunnvald Gråarnarson
-
-Serious and intolerant.
-
-## Geirr Tersmannason
-
-Uncreative and honourable.
-
-## Lögorn Hööring
-
-Amusing and brutal.
-
-## Kormak Dollusson
-
-Short-sighted and highminded.
 
 
 # Tredjesöner
