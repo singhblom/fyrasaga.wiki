@@ -213,7 +213,7 @@ Egor Thorvaldsson - Lättlurad. Mellanbroder av Thorvaldssönerna. En god man, �
 
 Eskil Thorvaldsson - Misstänksam
 
-Eidan - Thorvalds spårande träl
+Eidan - Thorvalds spårande träl. Perception +3, Awareness 4, Hunt 5.
 
 Guire - Munter
 
