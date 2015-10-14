@@ -123,12 +123,9 @@ ritualerna. Harald insåg hans inflytande och tog honom därför som rådgivare.
 på att Harald inte lyssnar på järnfolket längre och det har lugnat ner honom en del.
 
 ## Smeden Caóhmin
-Smeden i byn är byns starkaste man. Han är också far till byns vackraste kvinna alla byns pojkar vill
-gifta sig med. Caóhmin har dock förklarat att den som vill gifta sig med hans dotter måste visa sig vara
-hans jämlike i styrkeprov. De unga män som inte är så starka ser istället till att vara nära vän med
-Caóhims två söner Aod och Aongas.
+Smeden i byn är byns starkaste man. Han är också far till byns vackraste kvinna, Aibhilinn, som alla byns pojkar vill gifta sig med, och den fula stackars Mildred. Caóhmin har dock förklarat att den som vill gifta sig med hans dotter måste visa sig vara hans jämlike i styrkeprov. De unga män som inte är så starka ser istället till att vara nära vän med Caóhims två söner Aod och Aongas. Aod blev dräpt av Erik Horning.
 
-Skeppsbyggaren Odd
+## Skeppsbyggaren Odd
 Odd bygger byns fiskebåtar. Hans son Orm bygger emellertid i hemlighet ett långskepp inne i skogen. Se
 ”konflikter” nedan. Hustrun heter Auda och de har utöver Orm två döttrar.
 
