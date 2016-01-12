@@ -106,8 +106,8 @@ fött honom några barn, och han är en klok och omtyckt hövding av folket.
 ## Thorvald Björnram
 Thorvald är näst Harald byns mäktigaste man då hans gård är störst och han har flera lojala män där. Han
 är av de behornades folk och är tyvärr den i byn som hyser störst förakt mot järnfolket, något han ofta
-framhåller. Han är också en av få i byn vars ätt inte på något sätt beblandats med jänrfolket. Detta
-beror dock egentligen på att hans far, som var en mäktig krigare, var den som slog ihjäl byns gamla
+framhåller. Han är också en av få i byn vars ätt inte på något sätt beblandats med järnfolket. Detta
+beror dock egentligen på att hans far, Egil Björnram, som var en mäktig krigare, var den som slog ihjäl byns gamla
 hövding när de behornade intog staden, och passade på att våldta ett gäng av byns kvinnor. I själva
 verket är det nog så att några av männen i byn kom till världen genom detta och Thorvald alltså är
 släkt med några halvhjärnfolklingar, men detta är inget som någon låtsas om. Thorvald är egentligen
