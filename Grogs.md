@@ -231,5 +231,11 @@ Orädd +2. Stridstränad. Alltid trained group med alla andra Tusensöner. Gylle
 * Ulstan - Fru som heter Milgid. Båge.
 * Ailín - Långt spjut och vresig.
 
+## Stenspjut
+
+* Mir - Soft and Devious. Bra på att smyga. Lite commando.
+* Virgyr - Cute, considerate, claustrophobic. Best at investigating cities.
+* Janurf - Handlare och fixare. Lite för generös dock.
+
 
 
