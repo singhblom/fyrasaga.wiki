@@ -195,17 +195,42 @@ Pojke. Bara fjorton fyllda. Dog när han plundrade grav i Häxkitteln.
 
 
 
-# Tredjesöner
+## Tusensönerna
 
-## Engbert
+### Virtue: Tusenson
 
-Överlevare och ärlig. Kortsvärd och sköld.
+Orädd +2. Stridstränad. Alltid trained group med alla andra Tusensöner. Gyllene
+ögon.
 
-## Ulstan
+### Ledarskap
 
-Fru som heter Milgid. Båge.
+* Gathos Bästefar - Ledare. Knowledgeable and Stiff.
+* Ighan Skuling - Kapten. Self-sufficient and Spontaneous. Utmärkt strateg.
+  Ledare för de Ömmelska Beridna.
+* Dorval Hynisken - Kapten. Shortsighted and Meticulous. Var en gång den bäste
+  svärdskämpen bland Tusensönerna.
+* Skrime Stark - Kapten. Pedantic and Winning. Second Sight.
+* Torrmas Torrmas - Kapten. Big-thinking and Dutiful. Dånande röst, hörs över
+  allt larm på slagfält.
+* Dale Valning - Kapten. Cultured and Grand. Ledare för Bågskytteriet och
+  spanarna. Weather-sense.
+* Ollias Bokhållare - Spymaster. Inte Tusenson. Lojal mest mot Dorval Hynisken
+  personligen, men även god vän med Bästefadern.
 
-## Ailín
+### Styrka
 
-Långt spjut och vresig.
+* Ömmelska beridna - 64 man. Kavalleri. Leds av Ighan Skuling.
+* Bågskytteriet - 220 man. Bågskyttar. Leds av Dale Valning.
+* Spanarna - 16 man. Leds av Dale Valning.
+* Järnspjuten - 202 man. Leds av Torrmas Torrmas.
+* Bronsspjuten - 91 man. Leds av Dorval Hynisken.
+* Stenspjuten - 103 man. Leds av Skrime Stark.
+
+## Grogs
+
+* Engbert - Överlevare och ärlig. Kortsvärd och sköld.
+* Ulstan - Fru som heter Milgid. Båge.
+* Ailín - Långt spjut och vresig.
+
+
 
