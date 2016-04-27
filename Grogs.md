@@ -223,6 +223,7 @@ Orädd +2. Stridstränad. Alltid trained group med alla andra Tusensöner. Gylle
 * Järnspjuten - 202 man. Leds av Torrmas Torrmas.
 * Bronsspjuten - 91 man. Leds av Dorval Hynisken.
 * Stenspjuten - 103 man. Leds av Skrime Stark.
+* Tross - 72. 39 kvinnor, 23 barn, 10 män. Leds av Ollias.
 
 ## Tusensöner
 
