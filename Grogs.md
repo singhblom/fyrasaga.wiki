@@ -202,7 +202,7 @@ Orädd +2. Stridstränad. Alltid trained group med alla andra Tusensöner. Gylle
 
 ### Ledarskap
 
-* Gathos Bästefar - Ledare. Knowledgeable and Stiff.
+* Gathos Förstefar - Ledare. Knowledgeable and Stiff.
 * Ighan Skuling - Kapten. Self-sufficient and Spontaneous. Utmärkt strateg.
   Ledare för de Ömmelska Beridna.
 * Dorval Hynisken - Kapten. Shortsighted and Meticulous. Var en gång den bäste
@@ -213,7 +213,7 @@ Orädd +2. Stridstränad. Alltid trained group med alla andra Tusensöner. Gylle
 * Dale Valning - Kapten. Cultured and Grand. Ledare för Bågskytteriet och
   spanarna. Weather-sense.
 * Ollias Bokhållare - Spymaster. Inte Tusenson. Lojal mest mot Skrime Stark
-  personligen, men även god vän med Bästefadern.
+  personligen, men även god vän med Förstefadern.
 
 ### Styrka
 
