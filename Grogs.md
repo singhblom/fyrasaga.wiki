@@ -193,9 +193,7 @@ Pojke. Bara fjorton fyllda. Dog när han plundrade grav i Häxkitteln.
 * Lögorn Hööring - Amusing and brutal. *Good eyesight, Athletics +5*
 * Kormak Dollusson - Short-sighted and highminded.
 
-
-
-## Tusensönerna
+# Tusensönerna
 
 ### Virtue: Tusenson
 
