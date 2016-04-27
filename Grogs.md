@@ -207,12 +207,12 @@ Orädd +2. Stridstränad. Alltid trained group med alla andra Tusensöner. Gylle
   Ledare för de Ömmelska Beridna.
 * Dorval Hynisken - Kapten. Shortsighted and Meticulous. Var en gång den bäste
   svärdskämpen bland Tusensönerna.
-* Skrime Stark - Kapten. Pedantic and Winning. Second Sight.
-* Torrmas Torrmas - Kapten. Big-thinking and Dutiful. Dånande röst, hörs över
+* Skrime Stark - Kapten. Pedantic and Big-thinking. Second Sight.
+* Torrmas Torrmas - Kapten. Unceremonious and Dutiful. Dånande röst, hörs över
   allt larm på slagfält.
 * Dale Valning - Kapten. Cultured and Grand. Ledare för Bågskytteriet och
   spanarna. Weather-sense.
-* Ollias Bokhållare - Spymaster. Inte Tusenson. Lojal mest mot Dorval Hynisken
+* Ollias Bokhållare - Spymaster. Inte Tusenson. Lojal mest mot Skrime Stark
   personligen, men även god vän med Bästefadern.
 
 ### Styrka
