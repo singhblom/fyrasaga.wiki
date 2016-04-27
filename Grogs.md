@@ -224,7 +224,7 @@ Orädd +2. Stridstränad. Alltid trained group med alla andra Tusensöner. Gylle
 * Bronsspjuten - 91 man. Leds av Dorval Hynisken.
 * Stenspjuten - 103 man. Leds av Skrime Stark.
 
-## Grogs
+## Tusensöner
 
 * Engbert - Överlevare och ärlig. Kortsvärd och sköld.
 * Ulstan - Fru som heter Milgid. Båge.
