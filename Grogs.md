@@ -6,7 +6,7 @@ Grogs är mindre karaktärer som vi har i en stor pool.
 Hetsig, följde med till Jättia.
 
 ## Amhalghaidh
-Fåfäng
+Fåfäng - kapten för Vessalias borgvakt. Mutad av Sigurd Sigurdsson med ett silkesskynke.
 
 ## Beatar
 Entusiastisk
